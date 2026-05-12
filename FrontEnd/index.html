@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App TCC</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>📝 Diary Misteri Kevin</h1>
+      </div>
+
+      <div class="card form-container">
+        <h2 id="formTitle">✨ Tambah Catatan Baru</h2>
+        <form id="noteForm">
+          <input type="hidden" id="noteId" />
+
+          <div class="input-group">
+            <label for="judul">Judul Catatan</label>
+            <input
+              type="text"
+              id="judul"
+              placeholder="Masukkan judul..."
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="isi">Isi Catatan</label>
+            <textarea
+              id="isi"
+              rows="4"
+              placeholder="Tulis detail catatanmu di sini..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" id="btnSubmit" class="btn-primary">
+            Simpan Catatan
+          </button>
+          <button
+            type="button"
+            id="btnCancel"
+            class="btn-secondary hidden"
+            onclick="cancelEdit()"
+          >
+            Batal Edit
+          </button>
+        </form>
+      </div>
+
+      <div class="card table-container">
+        <div class="table-header">
+          <h2>Daftar Catatan</h2>
+        </div>
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 25%">Judul</th>
+                <th style="width: 50%">Isi Catatan</th>
+                <th style="width: 25%; text-align: center">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="notesTableBody">
+              <tr>
+                <td colspan="3" class="text-center">Memuat catatan...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+### 1. GET - Mengambil semua data notes
+GET https://notes-backend-123230110-974788048184.asia-southeast2.run.app/api/v1/notes
+Content-Type: application/json
+
+
+### 2. POST - Menambahkan note baru
+POST https://notes-backend-123230110-974788048184.asia-southeast2.run.app/api/v1/notes
+Content-Type: application/json
+
+{
+  "judul": "Testing REST Client Buat ss ges",
+  "isi": "Data ini dibuat melalui REST Client untuk ngujian endpoint backend Cloud Run."
+}
+
+
+### 3. GET - Mengambil note berdasarkan ID
+GET https://notes-backend-123230110-974788048184.asia-southeast2.run.app/api/v1/notes/2
+Content-Type: application/json
+
+
+### 4. PUT - Mengedit note berdasarkan ID
+PUT https://notes-backend-123230110-974788048184.asia-southeast2.run.app/api/v1/notes/2
+Content-Type: application/json
+
+{
+  "judul": "Catatan Testing REST Client Updated",
+  "isi": "Data ini berhasil diperbarui melalui REST Client VS Code."
+}
+
+
+### 5. DELETE - Menghapus note berdasarkan ID
+DELETE https://notes-backend-123230110-974788048184.asia-southeast2.run.app/api/v1/notes/7
+Content-Type: application/json

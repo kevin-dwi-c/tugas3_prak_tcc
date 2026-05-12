@@ -1,0 +1,39 @@
+### 1. TEST SERVER (Pastikan server merespons "Hello World!")
+GET http://localhost:3000/
+
+### ========================================================
+
+### 2. CREATE : Tambah Catatan Baru
+POST http://localhost:3000/api/v1/notes
+Content-Type: application/json
+
+{
+    "judul": "Akhirnyaa Berhasil Ges",
+    "isi": "Alhamdulillah ges setelah sekian lama akhirnya berhasil juga"
+}
+
+### ========================================================
+
+### 3. READ : Ambil Semua Daftar Catatan
+GET http://localhost:3000/api/v1/notes
+
+### ========================================================
+
+### 4. READ : Ambil Satu Catatan Spesifik (Berdasarkan ID)
+GET http://localhost:3000/api/v1/notes/1
+
+### ========================================================
+
+### 5. UPDATE : Edit Catatan (Berdasarkan ID)
+PUT http://localhost:3000/api/v1/notes/1
+Content-Type: application/json
+
+{
+    "judul": "Belajar Express & Sequelize (Updated)",
+    "isi": "Isi catatan ini sudah berhasil di-update menggunakan metode PUT."
+}
+
+### ========================================================
+
+### 6. DELETE : Hapus Catatan (Berdasarkan ID)
+DELETE http://localhost:3000/api/v1/notes/1
